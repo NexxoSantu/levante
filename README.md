@@ -99,4 +99,4 @@ The engine, guardrails, publishing pipeline, web page and evaluation harness run
 
 ## How I worked
 
-I sell these studies, so the rules come from real deals. I wrote the spec (rules, threat model, acceptance criteria) and ran the evaluations. An AI coding agent wrote most of the code under my direction, and every rule change came from a failure seen in an evaluation run.
+I sell these studies, so the rules come from real deals. I wrote the spec (rules, threat model, acceptance criteria) and ran the evaluations. An AI coding agent wrote parts of the code under my direction, and every rule change came from a failure seen in an evaluation run.
